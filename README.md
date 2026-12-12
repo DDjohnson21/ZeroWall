@@ -6,6 +6,7 @@
 ---
 
 ## 📋 Table of Contents
+- [Demo Video](#demo-video)
 - [Overview](#overview)
 - [Problem Statement](#problem-statement)
 - [Architecture](#architecture)
@@ -15,6 +16,16 @@
 - [Benchmark Evidence](#benchmark)
 - [Screenshot Checklist](#screenshots)
 - [Disclaimer](#disclaimer)
+
+---
+
+## Demo Video <a name="demo-video"></a>
+
+Watch the full project walkthrough on YouTube:
+
+[![ZeroWall Demo](https://img.youtube.com/vi/J3y-1RC4t2s/maxresdefault.jpg)](https://youtu.be/J3y-1RC4t2s)
+
+**[▶ ZeroWall Demo on YouTube](https://youtu.be/J3y-1RC4t2s)**
 
 ---
 
@@ -154,6 +165,8 @@ Static defenses fail against adaptive attackers. Patch cycles are slow. ZeroWall
 ---
 
 ## Demo Instructions <a name="demo"></a>
+
+> **Prefer video?** See the [Demo Video](#demo-video) above for a full walkthrough.
 
 ### Prerequisites
 ```bash

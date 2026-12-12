@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-ZeroWall is a multi-agent AI Moving Target Defense (MTD) system built for the NVIDIA DGX Spark hackathon. When an attack is detected, it generates behavior-preserving code mutation candidates, replays known exploits against each, verifies functional correctness with tests, scores risk, and deploys the winning hardened variant. The intended runtime is a CUDA/GPU DGX Spark box; CPU-only development works via fallbacks (pandas instead of cuDF, mock inference clients).
+ZeroWall is a multi-agent AI Moving Target Defense (MTD) system built for the NVIDIA DGX Spark hackathon. When an attack is detected, it generates behavior-preserving code mutation candidates, replays known exploits against each, verifies functional correctness with tests, scores risk, and deploys the winning hardened variant. The intended runtime is a CUDA/GPU DGX Spark box.
 
 **Safety:** All "vulnerabilities," exploits, and deploys are simulated and target only the local demo FastAPI app (in-memory state, predefined non-harmful HTTP payloads). There is no real offensive tooling. Preserve this property when editing the target app or exploit agent.
 
